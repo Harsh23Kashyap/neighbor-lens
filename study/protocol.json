@@ -1,0 +1,42 @@
+{
+  "arithmetic": "Python Fraction; serialize every exact value as reduced numerator/denominator string. Canonical sorted JSON for reproducible output.",
+  "average_budgets": [
+    "1/32",
+    "1/16",
+    "1/8"
+  ],
+  "baseline": "Equation 1 Tanimoto and Equation 2 all-pairs CSO, reimplemented independently; validation absent in this authored cohort",
+  "cohort": "384 cases: 4 training sizes x 3 test sizes x 4 near fractions x 4 shared-bit counts x 2 allocations. Four anchor training items have disjoint four-bit sets; added training items are unrelated decoys. Every test item has four bits, with k anchor bits plus 4-k private bits for designated near tests, otherwise entirely private. Concentrated uses anchor 0, round robin uses test index modulo 4. Identical fingerprints are allowed with distinct item identities and are explicitly exposed, not canonical molecular duplicates.",
+  "decisions": "Average CSO <= budget means low average only; it does not claim a no-close-neighbor certificate. Strict certificate is all pairwise similarities <= tau with a nonempty training set. Report conjunction low_average and exposed as a semantic mismatch, not as a statistical error of the paper.",
+  "default": "Choose smallest case ID at n=32, m=4, near_quarters=4, shared_bits=4, allocation=round_robin; tau=3/4 and budget=1/8. This is a designed dilution illustration, not a typical observed case.",
+  "deletion": "Remove precisely every original training item with similarity > tau to at least one fixed test item. Record removal IDs, retained fraction, post-CSO/max/coverage. Empty retained training means infeasible certificate, not successful zero overlap. No alternative split algorithm, UMAP, scaffold, SPECTRA or model is executed.",
+  "doi": "10.26434/chemrxiv.15007205/v1",
+  "extension": "For each test item, record maximum train Tanimoto. Report mean maximum and fraction with maximum strictly greater than tau. Hold every test item fixed; remove all training endpoints incident to any edge > tau to certify zero such exposure. This is the unique minimal removal set when only training deletion is allowed.",
+  "limitations": [
+    "No empirical molecular dataset or model performance measured",
+    "Added decoys alter train size/composition deliberately; this illustrates metric semantics rather than comparing named splitters at a fixed dataset size",
+    "Nearest neighbors also depend on feature representation and do not establish chemical similarity or predictive difficulty",
+    "Deletion certificate is tied to explicit tau and training-only deletion with a fixed test set; it may remove useful data or become infeasible",
+    "No novelty or universal criticism of CSO; average and maximum answer different questions"
+  ],
+  "paper": "Chemical space separation: Scaffold and UMAP splits are closer to random than we think",
+  "primary_outputs": [
+    "Every exact pairwise similarity and row maxima",
+    "All 3456 case/threshold/budget contexts including tied and zero cases",
+    "All 1152 threshold deletion receipts",
+    "Matched n=4/8/16/32 trajectories and invariant nearest exposure",
+    "Full cohort aggregates; no statistical significance tests"
+  ],
+  "question": "How does adding unrelated training items affect all-pairs CSO, nearest-neighbor exposure, and the training retention cost of a strict similarity certificate?",
+  "release": "Public release may include independently authored inputs/code/results, citations and links. Acquired upstream source/data and private correspondence excluded because code/data redistribution rights were not established.",
+  "replay": "Run authored study twice after seal; require byte-identical raw outputs. Retain failures and amendments; no scoring before seal.",
+  "scope": "Constructed exact binary-set experiment, not a MoleculeNet replication or molecular generalization claim",
+  "thresholds": [
+    "1/4",
+    "1/2",
+    "3/4"
+  ],
+  "title": "Neighbor Lens",
+  "validation": "Independent checker uses binary bit masks and integer intersection/union counts, independently recomputes all summaries and deletion certificates; minimality by necessity of each removed endpoint and exhaustive all 16 anchor-removal subsets, with decoys retained. Relabel bits and reverse item order invariance controls; invalid empty inputs rejected; disjoint and identical feature controls. Corrupt CSO, a nearest value, deletion membership, and a decision: checker must reject each.",
+  "version": 1
+}
