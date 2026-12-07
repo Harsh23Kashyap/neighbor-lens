@@ -1,0 +1,17 @@
+[
+  {
+    "authors": [
+      "Bryn Marie Reimer",
+      "Vy Do",
+      "Anna G. Green"
+    ],
+    "doi": "10.26434/chemrxiv.15007205/v1",
+    "status": "ChemRxiv preprint v1; not peer reviewed",
+    "title": "Chemical space separation: Scaffold and UMAP splits are closer to random than we think",
+    "url": "https://people.cs.umass.edu/~annagreen/publication/reimer_chemspace/"
+  },
+  {
+    "title": "Pinned source implementation; inspected, not executed or redistributed",
+    "url": "https://github.com/vynkdo/SPECTRA_evaluation/tree/1738ba87d389c842b8ab63c9f1f5bad9f7a70ba2"
+  }
+]
