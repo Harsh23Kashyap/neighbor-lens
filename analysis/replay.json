@@ -1,0 +1,19 @@
+{
+  "status": "byte_identical",
+  "sha256": "4bca61155f07ef327dd3a62b55d3f850d9907a2e45e4045a46fd02c672ab1fae",
+  "bytes": 1920348,
+  "second_run": {
+    "cases": 384,
+    "threshold_receipts": 1152,
+    "contexts": 3456,
+    "low_average": 3006,
+    "low_average_with_exposure": 972,
+    "exposed_receipts": 432,
+    "infeasible_receipts": 36,
+    "sha256": "4bca61155f07ef327dd3a62b55d3f850d9907a2e45e4045a46fd02c672ab1fae",
+    "bytes": 1920348,
+    "elapsed_seconds": 0.3196444170025643
+  },
+  "protocol_amendments": [],
+  "failures": []
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "file": "neighbor-lens-case-384.json",
+    "case": 384,
+    "result": "exact_full_case_and_receipt"
+  },
+  {
+    "file": "neighbor-lens-case-319.json",
+    "case": 319,
+    "result": "exact_full_case_and_receipt"
+  },
+  {
+    "file": "neighbor-lens-filtered-census.csv",
+    "rows": 66,
+    "result": "exact_case_order_and_values"
+  }
+]

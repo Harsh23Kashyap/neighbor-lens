@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "study_sha256": "4bca61155f07ef327dd3a62b55d3f850d9907a2e45e4045a46fd02c672ab1fae",
+  "counts": {
+    "pairwise_values": 53760,
+    "anchor_subsets": 18432,
+    "invariance_controls": 768,
+    "cases": 384,
+    "threshold_receipts": 1152,
+    "contexts": 3456,
+    "low_average": 3006,
+    "low_average_with_exposure": 972,
+    "exposed_receipts": 432,
+    "infeasible_receipts": 36
+  },
+  "known_answer_controls": 2,
+  "invalid_input_controls": 3,
+  "rejected_mutants": [
+    "cso",
+    "nearest",
+    "deletion",
+    "decision"
+  ],
+  "elapsed_seconds": 0.7495315839987597
+}
