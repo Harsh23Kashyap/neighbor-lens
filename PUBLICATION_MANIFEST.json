@@ -1,0 +1,33 @@
+{
+  "scope": "Reviewed allowlisted independent derivative; excludes acquired sources and private outreach; manifest excludes itself",
+  "files": {
+    "build.py": "eeff8d0a5d544a69ea1e41372e11422063fb6fadaab80bb17bcc603e8272068b",
+    "LICENSE": "bd954687179fe6089d2bfb70b961e257a5e3d08c612a74b4238340996846700b",
+    "SOURCES.md": "8fcee9a526f045ac97b4a2d66c29d5fd618ea68948796847b9a4df003e5626a5",
+    "QUALITY.md": "ce4920876043bca312370d378c43b7b09b8dcf6e3e58b20d2ada10d0d3e35fa8",
+    "README.md": "e7cefa7dcce544491e95d97a8d35ff4e72534214b8bd9f5898776d7092eeeb5e",
+    ".gitignore": "32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b",
+    "FINDINGS.md": "1d8ef0e90174234f96649471226785fffa70d85655f86700c39ab1a87da9c3c1",
+    "wait_for_artifact.py": "09a93b9229fc24c12dc1af2f491efe763ba3f2a4ad3188c97fd3e5d72b94258b",
+    "NOTICE.md": "c2a980c9777bb215aa30cf7ade10ead53da1a94ad19d2e32ed4626ba4c639f85",
+    "study/inputs.json": "4615f6c9f52926f2f3bc342493ed4397ed3c7cce400a448f2b87c62283f99e0d",
+    "study/protocol.json": "f0741a341f92b254bfbc260c693771870610f9f5b8a13544d7e6761c412113e2",
+    "analysis/replay.json": "1c891bb614851068069853a9cfe59e787fa65ec2407c8c6dada781b280ee863f",
+    "analysis/protocol-seal.json": "34763acc0825ff931970853a2cb17e71b28f50fc411c4c31e64d2519f98603e0",
+    "analysis/local-export-verification.json": "899af5f8243f9e8b412904f06cdfaae8064d3fac69a4f06615a7f63e616b0e97",
+    "website/study.json": "c1ae470e25889698ee6fe43220137d7f8b992374aa59c92fc7b095399f30313c",
+    "website/index.html": "ca79a52d1838e4f005068c3520cd4b318c81791a901144bb14ea7d5c4b5907d3",
+    "website/404.html": "a4e5ebf1e7c79fa712ddc23945df82a0bcf4b4be78404b740fd500bf51d47ffa",
+    "website/app.8847e9c802260a11.js": "8847e9c802260a11c38585afc6147d22df3586c7cefcb8b690345884529d7863",
+    "website/style.css": "9f1c6267c0750140e8f48947fdc072677b396ac1c077a45ea04496fa2c711e10",
+    "code/run_study.py": "1c67f5e2000d50fa104d4dc1443ae8d15020bbcc78b7592441446edf7940fcd6",
+    "code/check_study.py": "62083760a6c5c2a92313b7acdd9edc1e0aed84076fbecdfc16ee5c3552778400",
+    "results/study.json": "4bca61155f07ef327dd3a62b55d3f850d9907a2e45e4045a46fd02c672ab1fae",
+    "results/validation.json": "50040da823a1981625375b9039b0f5c3f9b1a36054a89883eed2e79a642d49ae",
+    "src/sources.json": "d2372725650f950c87f740c8836449c7e6cb8a4a2d8f73db3b9f662f6ba6ec6a",
+    "src/index.html": "bcb5c735882b3dd4b852e6a4799fbb347c60cee1a0bc2d3b8149958bc9bf397f",
+    "src/style.css": "9f1c6267c0750140e8f48947fdc072677b396ac1c077a45ea04496fa2c711e10",
+    "src/app.js": "8847e9c802260a11c38585afc6147d22df3586c7cefcb8b690345884529d7863",
+    ".github/workflows/pages.yml": "e54a84b8a30d8de5479c7224bc54cd7f848471b750e111cd8d476f66fa54e24f"
+  }
+}
